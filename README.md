@@ -105,7 +105,7 @@ docker --version
 ### 1. Clone the repository
 
 ```powershell
-git clone https://github.com/<your-account>/credit-card-fraud-dw.git
+git clone https://github.com/DangTitus2801/credit-card-fraud-dw.git
 cd credit-card-fraud-dw
 ```
 
