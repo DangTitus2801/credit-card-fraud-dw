@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.joblib binary
+*.docx binary
+*.pdf binary

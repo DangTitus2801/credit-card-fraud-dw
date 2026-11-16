@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ccdw"
+version = "1.0.0"
+description = "Kho dữ liệu thẻ tín dụng tích hợp phát hiện gian lận"
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m \"not slow\""
+markers = ["slow: ghi vào kho (T03 chạy lại batch) – chạy bằng pytest -m slow"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["src", "dashboard", "tests"]
+extend-exclude = ["data", "models"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "C4", "PIE", "RUF", "PERF", "PL"]
+# RUF001–003: ký tự tiếng Việt và ký hiệu (–, ×, →) trong chuỗi/comment là cố ý
+# PLR2004: hằng số nghiệp vụ (ngưỡng, số ngày) viết thẳng cho dễ đọc
+# C408, RUF005: dict(a=1) và list + list giữ cho dễ đọc; RUF046: int(round(x)) với số numpy là cần thiết
+ignore = ["RUF001", "RUF002", "RUF003", "PLR2004", "PLR0913", "PLR0915", "PLR0912", "PLR0911", "PLR0917", "PLC0415",
+          "C408", "RUF005", "RUF046"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["ccdw", "lib"]
+
+[tool.coverage.run]
+source = ["ccdw"]

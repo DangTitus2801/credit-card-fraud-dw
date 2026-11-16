@@ -1,0 +1,45 @@
+# Giao diện dashboard: chữ Be Vietnam Pro, nền sáng/tối riêng, bảng màu biểu đồ kiểm định cho người mù màu.
+[global]
+# bộ lọc gán giá trị qua session_state để giữ khi đổi trang; select_slider vẫn cần value để ở chế độ khoảng
+disableWidgetStateDuplicationWarning = true
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+font = "Be Vietnam Pro:https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap, sans-serif"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+headingFontSizes = ["2rem", "1.35rem", "1.12rem", "1rem", "1rem", "1rem"]
+baseFontSize = 15
+baseRadius = "0.45rem"
+showWidgetBorder = true
+showSidebarBorder = true
+chartSequentialColors = ["#e3eefc", "#cde2fb", "#b7d3f6", "#9ec5f4", "#6da7ec", "#3987e5", "#2a78d6", "#1c5cab", "#104281", "#0d366b"]
+
+[theme.light]
+primaryColor = "#2a78d6"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f4f8"
+textColor = "#1a2433"
+borderColor = "#dde3ea"
+dataframeBorderColor = "#e6eaf0"
+linkColor = "#1c5cab"
+chartCategoricalColors = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300", "#6250d6", "#e34948"]
+
+[theme.light.sidebar]
+backgroundColor = "#f4f6f9"
+secondaryBackgroundColor = "#e9edf2"
+
+[theme.dark]
+primaryColor = "#3987e5"
+backgroundColor = "#12171e"
+secondaryBackgroundColor = "#1c232d"
+textColor = "#e6eaf0"
+borderColor = "#2b3440"
+dataframeBorderColor = "#262e39"
+linkColor = "#86b6ef"
+chartCategoricalColors = ["#3987e5", "#d95926", "#199e70", "#c98500", "#d55181", "#008300", "#9085e9", "#e66767"]
+
+[theme.dark.sidebar]
+backgroundColor = "#0d1117"
+secondaryBackgroundColor = "#1a212a"
